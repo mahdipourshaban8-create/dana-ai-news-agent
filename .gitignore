@@ -1,0 +1,21 @@
+# Secrets & local config
+.env
+
+# Python virtual env & cache
+.venv/
+__pycache__/
+*.pyc
+
+# Local database & logs
+data/
+logs/
+*.db
+*.log
+
+# Temp scripts & personal launcher
+test_tg.py
+run_agent.bat
+
+# OS junk
+Thumbs.db
+.DS_Store
